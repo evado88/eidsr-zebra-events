@@ -1,0 +1,7 @@
+/.vscode
+/dags
+/menv
+/zebra_payload.json
+/exports
+config/zebra_auth.json
+config/eIDSR_auth.json
